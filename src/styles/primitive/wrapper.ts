@@ -13,6 +13,7 @@ export type SizeProps = {
 	$dSize?: (string | undefined)[],
 	$maxSize?: (string | undefined)[],
 	$minSize?: (string | undefined)[],
+	$zIndex?: string
 }
 
 export type FlexProps = {
@@ -20,6 +21,8 @@ export type FlexProps = {
 	$ai?: string, 
 	$gTCol?: string, 
 	$gTRow?: string, 
+	$gCol?: string, 
+	$gRow?: string, 
 	$margin?: string,
 	$boxSizing?: string,
 	$overflow?: string,
@@ -46,6 +49,8 @@ export const Wrapper = styled.div<WrapperProps>`
 	flex-wrap: ${({$fWrap}) => $fWrap};
 	grid-template-columns: ${({$gTCol}) => $gTCol};
 	grid-template-rows: ${({$gTRow}) => $gTRow};
+	grid-column: ${({$gCol}) => $gCol};
+	grid-row: ${({$gRow}) => $gRow};
 	margin: ${({$margin}) => $margin ?? "0"};
 	width: ${({$dSize}) => $dSize?.[0]};
 	height: ${({$dSize}) => $dSize?.[1]};
@@ -62,6 +67,7 @@ export const Wrapper = styled.div<WrapperProps>`
 	cursor: ${({$cursor}) => $cursor};
 	flex: ${({$flex}) => $flex};
 	list-style: ${({$listStyle}) => $listStyle};
+	z-index: ${({$zIndex}) => $zIndex};
 	
 	padding: ${({$pad}) =>$pad};
 	gap: ${({$gap}) => $gap};

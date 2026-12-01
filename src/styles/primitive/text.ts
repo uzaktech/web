@@ -25,7 +25,8 @@ export type TextProps = {
 	$align?: string,
 	$tDecoration?: string,
 	$uSelect?: string,
-	$titleFont?: boolean
+	$titleFont?: boolean,
+	$zIndex?: string
 }
 
 export const defaultText = (props: TextProps & {theme: DefaultTheme}) => css`
@@ -49,6 +50,7 @@ export const defaultText = (props: TextProps & {theme: DefaultTheme}) => css`
 	text-decoration: ${props.$tDecoration};
 	letter-spacing: ${props.$titleFont ? "-.03rem" : props.$lSpacing};
 	user-select: ${props.$uSelect};
+	z-index: ${props.$zIndex};
 
 	${props.$opcHover != null && css`
 		&:hover 
