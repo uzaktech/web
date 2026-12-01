@@ -176,21 +176,30 @@
 		"youbloom": {
 			"title": "Desenvolvedor React",
 			"category": "youbloom · Estágio",
-			"p1": "Estagiário de desenvolvimento React em uma equipe de mais de 10 pessoas na youbloom, uma plataforma de eventos ao vivo para música, comédia e teatro. Desenvolvo e lanço funcionalidades na plataforma enquanto resolvo bugs, colaborando de perto com a equipe de produto e engenharia usando React, TypeScript e Vite.",
-			"p2": "Nas minhas primeiras semanas resolvi dois problemas visuais, construí uma nova página para edição de atualizações de campanhas e ajustei os redirecionamentos associados."
+			"p1": "Estagiário de desenvolvimento React na youbloom, uma plataforma de eventos ao vivo que ajuda artistas, casas de shows e promotores a ampliar seu público em música, comédia e teatro.",
+			"p2": "Contribuí para o desenvolvimento e manutenção da plataforma web, implementando funcionalidades, resolvendo problemas de interface e colaborando com as equipes de produto e engenharia usando React, TypeScript e Vite.",
+			"keyContributions": {
+				"title": "Principais contribuições:",
+				"list": "Resolvi três problemas relevantes de interface nos painéis de criadores e eventos. \n Desenvolvi o fluxo de edição para atualizações de campanhas. \n Corrigi falhas de integração com a API nos fluxos de criação e edição de atualizações de campanhas. \n Melhorei o comportamento e a consistência de componentes entre inputs de formulário, wrappers e elementos de call-to-action."
+			}
 		},
 		"vexio": {
 			"title": "Desenvolvedor Full-stack",
 			"category": "Produto · SaaS",
 			"p1": "Desenvolvi um produto SaaS completo para clínicas odontológicas como um dos produtos de um estúdio de software. Cuidei de toda a parte técnica, do frontend e backend ao banco de dados, deploy e infraestrutura.",
-			"p2": "Construí um backend com mais de 150 endpoints em C# e .NET com PostgreSQL, além de um frontend Next.js estilizado com SCSS. O produto foi lançado em produção e a primeira clínica contratou o serviço menos de 2 semanas após o deploy.",
-			"p3": "Também solucionei um incidente de mineração não autorizada na VPS de hospedagem: fechei portas de firewall expostas, troquei chaves SSH, reiniciei e protegi o servidor."
+			"keyContributions": {
+				"title": "Principais contribuições:",
+				"list": "Desenvolvi um backend com mais de 150 endpoints de API usando C# e .NET, com PostgreSQL. \n Projetei e estruturei um banco de dados PostgreSQL com mais de 40 tabelas, hospedado em um Servidor Virtual Privado (VPS). \n Construí o frontend com Next.js e SCSS, incluindo painéis para gestão de usuários, faturamento, gestão de tratamentos e outras operações da clínica. \n Desenvolvi uma API de gerenciamento de arquivos com armazenamento local hospedada em um VPS. \n Realizei o deploy da aplicação full-stack utilizando Docker e Nginx. \n Configurei pipelines de CI/CD em três repositórios, automatizando o deploy da aplicação para o VPS. \n Respondi a um incidente de cryptojacking no VPS fechando portas expostas no firewall, rotacionando chaves SSH e reiniciando o servidor."
+			}
 		},
 		"consulting": {
 			"title": "Assistente de Desenvolvimento Web",
 			"category": "Projeto de Consultoria",
-			"p1": "Apoiei um projeto de consultoria focado em aprimorar a estrutura e estabilidade de uma aplicação web existente. Trabalhei principalmente no Next.js e React, corrigindo bugs e implementando pequenas funcionalidades junto ao consultor principal. Também investiguei e corrigi problemas em Python quando necessário.",
-			"p2": "Resolvi mais de 20 bugs na base de código Next.js e React, incluindo uma questão em Python envolvendo a biblioteca Selenium."
+			"p1": "Contribuí para um projeto de consultoria focado em melhorar a estrutura, estabilidade e manutenibilidade de uma aplicação web existente, atuando ao lado do consultor principal no desenvolvimento frontend e na correção de bugs.",
+			"keyContributions": {
+				"title": "Principais contribuições:",
+				"list": "Resolvi mais de 20 bugs na base de código Next.js e React da aplicação. \n Implementei pequenas funcionalidades de frontend e melhorias em componentes existentes. \n Investiguei e corrigi um problema em Python envolvendo a biblioteca Selenium. \n Apoiei melhorias contínuas na base de código para aumentar a estabilidade e confiabilidade da aplicação."
+			}
 		}
 	},
 	"footer": {

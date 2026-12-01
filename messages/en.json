@@ -176,21 +176,30 @@
 		"youbloom": {
 			"title": "React Developer",
 			"category": "youbloom · Internship",
-			"p1": "React Developer intern on a 10+ person tech team at youbloom, a live events platform helping artists, venues, and promoters grow audiences for music, comedy, and theatre. I build and ship features across the web platform while fixing bugs, working closely with the product and engineering team using React, TypeScript, and Vite.",
-			"p2": "In my first weeks I fixed two UI glitches, then built a new page for editing Campaign Updates and adjusted the related redirections."
+			"p1": "React Developer Intern at youbloom, a live events platform helping artists, venues, and promoters grow their audiences across music, comedy, and theatre.",
+			"p2": "Contributed to the development and maintenance of the web platform, building features, resolving UI issues, and collaborating with the product and engineering teams using React, TypeScript, and Vite.",
+			"keyContributions": {
+				"title": "Key contributions:",
+				"list": "Resolved three significant UI issues across creator and event dashboards. \n Developed the editing flow for campaign updates. \n Fixed API integration issues in campaign update creation and editing workflows. \n Improved component behavior and consistency across form inputs, wrappers, and call-to-action elements."
+			}
 		},
 		"vexio": {
 			"title": "Full-stack Developer",
 			"category": "Product · SaaS",
 			"p1": "Built an end-to-end SaaS product for dental clinics as one of the products of a software studio. I handled the entire technical side, from the frontend and backend to the database, deployment, and infrastructure.",
-			"p2": "I built a backend with 150+ endpoints in C# and .NET on PostgreSQL, plus a Next.js frontend styled with SCSS. The product launched in production, and the first clinic signed up less than 2 weeks after deployment.",
-			"p3": "I also handled a cryptojacking incident on the hosting VPS: I closed exposed firewall ports, rotated the SSH keys, and rebooted and secured the server."
+			"keyContributions": {
+				"title": "Key contributions:",
+				"list": "Developed a backend with 150+ API endpoints using C# and .NET, backed by PostgreSQL. \n Designed and structured a PostgreSQL database with 40+ tables, deployed on a Virtual Private Server (VPS). \n Built the frontend using Next.js and SCSS, featuring dashboards for user management, billing, treatment management, and other clinic operations. \n Developed a file management API with local storage hosted on a VPS. \n Deployed the full-stack application using Docker and Nginx. \n Configured CI/CD pipelines across three repositories, automating application deployment to the VPS. \n Responded to a cryptojacking incident on the VPS by closing exposed firewall ports, rotating SSH keys, and rebooting the server."
+			}
 		},
 		"consulting": {
 			"title": "Web Development Assistant",
 			"category": "Consulting project",
-			"p1": "Supported a consulting project focused on improving the structure and stability of an existing web application. I worked mainly on the Next.js and React side, fixing bugs and implementing small features alongside the main consultant. I also investigated and fixed a Python issue when needed.",
-			"p2": "I resolved 20+ bugs across the Next.js and React codebase, including a Python issue involving the Selenium library."
+			"p1": "Contributed to a consulting project focused on improving the structure, stability, and maintainability of an existing web application, working alongside the lead consultant on frontend development and bug fixing.",
+			"keyContributions": {
+				"title": "Key contributions:",
+				"list": "Resolved 20+ bugs across the application's Next.js and React codebase. \n Implemented small frontend features and improvements to existing components. \n Investigated and fixed a Python issue involving the Selenium library. \n Supported ongoing codebase improvements to enhance application stability and reliability."
+			}
 		}
 	},
 	"footer": {

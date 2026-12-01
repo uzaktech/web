@@ -21,7 +21,7 @@ export const experiences: ExperiencesType[] = [
 		],
 		links: [{label: "youbloom", url: "https://www.youbloom.com"}],
 		stackLabels: ["react_js", "vite", "ts"],
-		dateRange: {start: new Date(2026, 8, 1)}
+		dateRange: {start: new Date(2026, 8, 1), end: new Date(2026, 11, 1)}
 	},
 	{
 		id: "vexio",

@@ -176,21 +176,30 @@
 		"youbloom": {
 			"title": "React-Entwickler",
 			"category": "youbloom · Praktikum",
-			"p1": "React-Entwickler-Praktikant in einem über 10-köpfigen Tech-Team bei youbloom, einer Plattform für Live-Events, die Künstlern, Spielstätten und Veranstaltern hilft, ihr Publikum in den Bereichen Musik, Comedy und Theater auszubauen. Ich entwickle neue Funktionen für die Webplattform, behebe Bugs und arbeite eng mit dem Produkt- und Engineering-Team mit React, TypeScript und Vite zusammen.",
-			"p2": "In meinen ersten Wochen habe ich zwei Darstellungsfehler behoben, anschließend eine neue Seite zum Bearbeiten von Kampagnen-Updates entwickelt und die zugehörigen Weiterleitungen angepasst."
+			"p1": "React-Entwickler-Praktikant bei youbloom, einer Plattform für Live-Events, die Künstlern, Spielstätten und Veranstaltern hilft, ihr Publikum in den Bereichen Musik, Comedy und Theater auszubauen.",
+			"p2": "Mitwirkung an der Entwicklung und Wartung der Webplattform – Entwicklung neuer Funktionen, Behebung von UI-Problemen sowie Zusammenarbeit mit den Produkt- und Engineering-Teams mit React, TypeScript und Vite.",
+			"keyContributions": {
+				"title": "Wichtigste Beiträge:",
+				"list": "Drei wesentliche UI-Probleme in den Creator- und Event-Dashboards behoben. \n Den Bearbeitungs-Flow für Kampagnen-Updates entwickelt. \n API-Integrationsfehler in den Erstellungs- und Bearbeitungs-Workflows für Kampagnen-Updates behoben. \n Komponentenverhalten und -konsistenz bei Formulareingaben, Wrappern und Call-to-Action-Elementen verbessert."
+			}
 		},
 		"vexio": {
 			"title": "Full-Stack-Entwickler",
 			"category": "Produkt · SaaS",
 			"p1": "Entwicklung eines End-to-End-SaaS-Produkts für Zahnarztpraxen im Rahmen eines Softwarestudios. Ich habe die gesamte technische Umsetzung verantwortet – vom Frontend und Backend über die Datenbank bis hin zu Deployment und Infrastruktur.",
-			"p2": "Ich habe ein Backend mit über 150 Endpunkten in C# und .NET auf PostgreSQL sowie ein mit SCSS gestaltetes Next.js-Frontend aufgebaut. Das Produkt ging live, und bereits weniger als zwei Wochen nach dem Deployment registrierte sich die erste Praxis.",
-			"p3": "Zudem habe ich einen Cryptojacking-Vorfall auf dem Hosting-VPS behoben: offene Firewall-Ports geschlossen, SSH-Schlüssel rotiert und den Server neu gestartet sowie abgesichert."
+			"keyContributions": {
+				"title": "Wichtigste Beiträge:",
+				"list": "Backend mit über 150 API-Endpunkten in C# und .NET auf Basis von PostgreSQL entwickelt. \n PostgreSQL-Datenbank mit über 40 Tabellen entworfen und strukturiert, bereitgestellt auf einem Virtual Private Server (VPS). \n Frontend mit Next.js und SCSS entwickelt, inklusive Dashboards für Benutzerverwaltung, Abrechnung, Behandlungsverwaltung und weitere Praxisabläufe. \n Dateiverwaltungs-API mit lokalem Speicher auf einem VPS entwickelt. \n Full-Stack-Anwendung mithilfe von Docker und Nginx bereitgestellt. \n CI/CD-Pipelines über drei Repositories hinweg konfiguriert, um das Deployment auf dem VPS zu automatisieren. \n Auf einen Cryptojacking-Vorfall auf dem VPS reagiert, indem offene Firewall-Ports geschlossen, SSH-Schlüssel rotiert und der Server neu gestartet wurde."
+			}
 		},
 		"consulting": {
 			"title": "Assistent für Webentwicklung",
 			"category": "Beratungsprojekt",
-			"p1": "Unterstützung eines Beratungsprojekts zur Verbesserung von Struktur und Stabilität einer bestehenden Webanwendung. Mein Schwerpunkt lag auf Next.js und React, wo ich gemeinsam mit dem Hauptberater Bugs behoben und kleinere Features umgesetzt habe. Bei Bedarf habe ich außerdem ein Problem in Python analysiert und gelöst.",
-			"p2": "Ich habe über 20 Bugs in der Next.js- und React-Codebasis behoben, darunter auch einen Python-Fehler im Zusammenhang mit der Bibliothek Selenium."
+			"p1": "Mitwirkung an einem Beratungsprojekt zur Verbesserung von Struktur, Stabilität und Wartbarkeit einer bestehenden Webanwendung – Zusammenarbeit mit dem Lead-Berater bei Frontend-Entwicklung und Fehlerbehebung.",
+			"keyContributions": {
+				"title": "Wichtigste Beiträge:",
+				"list": "Über 20 Bugs in der Next.js- und React-Codebasis der Anwendung behoben. \n Kleinere Frontend-Features und Verbesserungen an bestehenden Komponenten umgesetzt. \n Ein Python-Problem im Zusammenhang mit der Bibliothek Selenium untersucht und behoben. \n Laufende Codebasis-Verbesserungen unterstützt, um Stabilität und Zuverlässigkeit der Anwendung zu steigern."
+			}
 		}
 	},
 	"footer": {

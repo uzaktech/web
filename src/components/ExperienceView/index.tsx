@@ -11,6 +11,7 @@ import { useState } from "react";
 import { ShrinkWrapper } from "../ShrinkWrapper";
 import { useLocale, useTranslations } from "next-intl";
 import { dateLocales, Locale } from "@/i18n/config";
+import { defaultTheme, rgba } from "@/styles";
 
 export const ExperienceView = () => {
 	return (
@@ -32,13 +33,25 @@ const ExperienceBox = ({e}: {e: ExperiencesType}) => {
 	const title = e.id ? t(`${e.id}.title`) : e.title;
 	const category = e.id ? t(`${e.id}.category`) : e.category;
 	const description = e.id 
-		? [t(`${e.id}.p1`), t(`${e.id}.p2`), ...(e.id === "vexio" ? [t("vexio.p3")] : [])] 
+		? [t(`${e.id}.p1`), ...(e.id == "youbloom" ? [t(`${e.id}.p2`)] : [])] 
 		: e.description;
 
 	const dateLocale = dateLocales[locale as Locale] ?? "en-US";
 	const presentText = t("present");
 	const moreText = t("more");
 	const lessText = t("less");
+
+	const keyContributions = e.id ? {
+		title: t(`${e.id}.keyContributions.title`),
+		list: t(`${e.id}.keyContributions.list`).split("\n")
+	} : null;
+
+	const formatDuration = (totalMonths: number) => {
+		const formatter = new Intl.DurationFormat(dateLocale, { style: "long" });
+
+		return formatter.format({years: Math.floor(totalMonths / 12), months: totalMonths % 12});
+	}
+	
 
 	return (
 		<AnimatedBox 
@@ -73,6 +86,12 @@ const ExperienceBox = ({e}: {e: ExperiencesType}) => {
 								{`${e.dateRange.start.toLocaleString(dateLocale, { month: 'short' })} ${e.dateRange.start.getFullYear()}`}
 								{" - "}	
 								{!e.dateRange.end ? presentText : `${e.dateRange.end.toLocaleString(dateLocale, { month: 'short' })} ${e.dateRange.end.getFullYear()}`}
+								<tx.Span $size="xv" $margin="0 7px 0" $uSelect="none" $weight="500" $opc={0.5}>·</tx.Span>
+
+								{formatDuration(
+									(((e.dateRange.end ?? new Date()).getFullYear() - e.dateRange.start.getFullYear()) * 12) + 
+									((e.dateRange.end ?? new Date()).getMonth() - e.dateRange.start.getMonth())
+								)}
 							</tx.Span>
 						}
 					</wp.Row>
@@ -89,15 +108,31 @@ const ExperienceBox = ({e}: {e: ExperiencesType}) => {
 				hiddenOnZero
 			>
 				{/* Information Column */}
-				<wp.Col $pad="0 17px 13px" $gap="7px" $dSize={["100%", undefined]}>
+				<wp.Col $pad="0 17px 13px" $gap="13px" $dSize={["100%", undefined]}>
 					{description.map((m, i) => 
-						<tx.P $maxWidth="43rem" $opc={0.7} $margin={`${i == 0 ? "1px" : "0"} 0 ${i == description.length ? "3px" : "0"}`} $wSpace="pre-line" key={i}>
+						<tx.P $maxWidth="47rem" $opc={0.7} $margin={`${i == 0 ? "1px" : "0"} 0 ${i == description.length ? "3px" : "0"}`} $wSpace="pre-line" key={i}>
 							{m}
 						</tx.P>
 					)}
+					{keyContributions && 
+						<wp.UlCol $maxSize={["47rem", undefined]}>
+							<tx.Span $opc={0.8} $margin="0 0 1px" $wSpace="pre-line" $weight="450">
+								{keyContributions.title}
+							</tx.Span>
+
+							{keyContributions.list.map((l, i) => 
+								<wp.Li key={i} $margin="3px 0 0" $overflow="hidden">
+									<tx.Span $margin="0 3px 0 7px" $opc={0.8} $weight="550" $size="xvi" $uSelect="none"> {">"} </tx.Span>
+									<tx.Span $opc={0.7} $wSpace="pre-line">
+										{l}
+									</tx.Span>
+								</wp.Li>
+							)}
+						</wp.UlCol>
+					}
 
 					{e.links && 
-						<wp.Row $gap="3px 9px" $fWrap="wrap" $pad="5px 0 0">
+						<wp.Row $gap="3px 9px" $fWrap="wrap" $pad="0px 0 0">
 							{e.links.map((l, i) => (
 								<Fragment key={i}>
 									{i != 0 && 

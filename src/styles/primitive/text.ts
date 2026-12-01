@@ -20,7 +20,7 @@ export type TextProps = {
 	$nowrap?: boolean,
 	$wSpace?: string,
 	$oHidden?: boolean,
-	$lineHeight?: number,
+	$lineHeight?: string,
 	$lSpacing?: string,
 	$align?: string,
 	$tDecoration?: string,

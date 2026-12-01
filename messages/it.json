@@ -176,21 +176,30 @@
 		"youbloom": {
 			"title": "Sviluppatore React",
 			"category": "youbloom · Stage",
-			"p1": "Stagista sviluppatore React in un team tecnico di oltre 10 persone presso youbloom, una piattaforma di eventi dal vivo che aiuta artisti, locali e promoter a far crescere il pubblico per musica, comicità e teatro. Sviluppo e rilascio funzionalità sulla piattaforma web risolvendo bug, lavorando a stretto contatto con il team di prodotto e ingegneria usando React, TypeScript e Vite.",
-			"p2": "Nelle prime settimane ho risolto due glitch dell'interfaccia, per poi realizzare una nuova pagina per la modifica degli aggiornamenti delle campagne e sistemare i relativi reindirizzamenti."
+			"p1": "Stagista sviluppatore React presso youbloom, una piattaforma di eventi dal vivo che aiuta artisti, locali e promoter a far crescere il proprio pubblico tra musica, comicità e teatro.",
+			"p2": "Ho contribuito allo sviluppo e alla manutenzione della piattaforma web, realizzando funzionalità, risolvendo problemi di interfaccia e collaborando con i team di prodotto e ingegneria usando React, TypeScript e Vite.",
+			"keyContributions": {
+				"title": "Contributi principali:",
+				"list": "Risolti tre rilevanti problemi di interfaccia nelle dashboard per creator ed eventi. \n Sviluppato il flusso di modifica per gli aggiornamenti delle campagne. \n Corretti problemi di integrazione API nei flussi di creazione e modifica degli aggiornamenti delle campagne. \n Migliorati il comportamento e la coerenza dei componenti tra input di form, wrapper ed elementi call-to-action."
+			}
 		},
 		"vexio": {
 			"title": "Sviluppatore Full-stack",
 			"category": "Prodotto · SaaS",
 			"p1": "Ho realizzato un prodotto SaaS end-to-end per cliniche odontoiatriche come uno dei prodotti di uno studio software. Ho gestito l'intero lato tecnico, dal frontend e backend fino al database, al deploy e all'infrastruttura.",
-			"p2": "Ho sviluppato un backend con oltre 150 endpoint in C# e .NET su PostgreSQL, oltre a un frontend Next.js stilizzato con SCSS. Il prodotto è andato in produzione e la prima clinica si è iscritta meno di 2 settimane dopo il rilascio.",
-			"p3": "Ho inoltre gestito un incidente di cryptojacking sul VPS di hosting: ho chiuso le porte esposte del firewall, ruotato le chiavi SSH e riavviato e messo in sicurezza il server."
+			"keyContributions": {
+				"title": "Contributi principali:",
+				"list": "Sviluppato un backend con oltre 150 endpoint API usando C# e .NET, supportato da PostgreSQL. \n Progettato e strutturato un database PostgreSQL con oltre 40 tabelle, distribuito su un Virtual Private Server (VPS). \n Realizzato il frontend con Next.js e SCSS, completo di dashboard per gestione utenti, fatturazione, gestione dei trattamenti e altre operazioni della clinica. \n Sviluppata un'API di gestione file con archiviazione locale ospitata su un VPS. \n Distribuito l'applicativo full-stack utilizzando Docker e Nginx. \n Configurate pipeline CI/CD su tre repository per automatizzare il deploy dell'applicazione sul VPS. \n Gestito un incidente di cryptojacking sul VPS chiudendo le porte esposte del firewall, ruotando le chiavi SSH e riavviando il server."
+			}
 		},
 		"consulting": {
 			"title": "Assistente Sviluppo Web",
 			"category": "Progetto di consulenza",
-			"p1": "Ho supportato un progetto di consulenza focalizzato sul miglioramento della struttura e della stabilità di un'applicazione web esistente. Ho lavorato principalmente sul lato Next.js e React, correggendo bug e implementando piccole funzionalità insieme al consulente principale. Quando necessario, ho anche analizzato e risolto un problema in Python.",
-			"p2": "Ho risolto oltre 20 bug nel codice Next.js e React, incluso un problema in Python relativo alla libreria Selenium."
+			"p1": "Ho contribuito a un progetto di consulenza focalizzato sul miglioramento della struttura, stabilità e manutenibilità di un'applicazione web esistente, lavorando al fianco del consulente principale su sviluppo frontend e risoluzione bug.",
+			"keyContributions": {
+				"title": "Contributi principali:",
+				"list": "Risolti oltre 20 bug nella codebase Next.js e React dell'applicazione. \n Implementate piccole funzionalità frontend e miglioramenti ai componenti esistenti. \n Analizzato e risolto un problema in Python relativo alla libreria Selenium. \n Supportato il miglioramento continuo della codebase per aumentare stabilità e affidabilità dell'applicazione."
+			}
 		}
 	},
 	"footer": {

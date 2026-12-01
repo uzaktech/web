@@ -176,21 +176,30 @@
 		"youbloom": {
 			"title": "Développeur React",
 			"category": "youbloom · Stage",
-			"p1": "Stagiaire développeur React au sein d'une équipe technique de plus de 10 personnes chez youbloom, une plateforme d'événements live aidant artistes, salles et promoteurs à développer leur public dans la musique, l'humour et le théâtre. Je développe et livre des fonctionnalités sur la plateforme web tout en corrigeant des bugs, en étroite collaboration avec l'équipe produit et ingénierie avec React, TypeScript et Vite.",
-			"p2": "Dès mes premières semaines, j'ai corrigé deux anomalies d'interface, puis conçu une nouvelle page d'édition des actualités de campagne et ajusté les redirections associées."
+			"p1": "Stagiaire développeur React chez youbloom, une plateforme d'événements live qui aide artistes, salles et promoteurs à développer leur public dans la musique, l'humour et le théâtre.",
+			"p2": "Contribution au développement et à la maintenance de la plateforme web : création de fonctionnalités, résolution de problèmes d'interface et collaboration avec les équipes produit et ingénierie avec React, TypeScript et Vite.",
+			"keyContributions": {
+				"title": "Contributions clés :",
+				"list": "Résolution de trois problèmes d'interface majeurs sur les tableaux de bord des créateurs et des événements. \n Développement du parcours d'édition pour les actualités de campagne. \n Correction de problèmes d'intégration API dans les flux de création et d'édition des actualités de campagne. \n Amélioration du comportement et de la cohérence des composants (champs de formulaire, conteneurs wrappers et boutons d'appel à l'action)."
+			}
 		},
 		"vexio": {
 			"title": "Développeur Full-stack",
 			"category": "Produit · SaaS",
 			"p1": "Création de bout en bout d'un produit SaaS destiné aux cliniques dentaires au sein d'un studio logiciel. J'ai pris en charge l'intégralité du volet technique, du frontend et du backend jusqu'à la base de données, au déploiement et à l'infrastructure.",
-			"p2": "J'ai développé un backend comptant plus de 150 endpoints en C# et .NET sur PostgreSQL, ainsi qu'un frontend Next.js stylisé avec SCSS. Le produit a été mis en production et la première clinique s'est inscrite moins de deux semaines après le lancement.",
-			"p3": "J'ai également résolu un incident de cryptojacking sur le VPS d'hébergement : fermeture des ports pare-feu exposés, rotation des clés SSH, redémarrage et sécurisation complète du serveur."
+			"keyContributions": {
+				"title": "Contributions clés :",
+				"list": "Développement d'un backend de plus de 150 endpoints API en C# et .NET, adossé à PostgreSQL. \n Conception et structuration d'une base de données PostgreSQL de plus de 40 tables, déployée sur un serveur privé virtuel (VPS). \n Réalisation du frontend avec Next.js et SCSS, incluant des tableaux de bord pour la gestion des utilisateurs, la facturation, le suivi des traitements et les opérations de la clinique. \n Développement d'une API de gestion de fichiers avec stockage local hébergée sur VPS. \n Déploiement de l'application full-stack avec Docker et Nginx. \n Configuration de pipelines CI/CD sur trois dépôts, automatisant le déploiement de l'application sur le VPS. \n Réponse à un incident de cryptojacking sur le VPS : fermeture des ports pare-feu exposés, rotation des clés SSH et redémarrage du serveur."
+			}
 		},
 		"consulting": {
 			"title": "Assistant Développement Web",
 			"category": "Mission de conseil",
-			"p1": "Intervention sur une mission de conseil visant à améliorer la structure et la stabilité d'une application web existante. J'ai principalement travaillé sur la partie Next.js et React, en corrigeant des bugs et en implémentant de petites fonctionnalités aux côtés du consultant principal. J'ai aussi analysé et résolu un problème Python ponctuel.",
-			"p2": "J'ai résolu plus de 20 bugs sur la base de code Next.js et React, ainsi qu'un problème Python lié à la bibliothèque Selenium."
+			"p1": "Contribution à une mission de conseil visant à améliorer la structure, la stabilité et la maintenabilité d'une application web existante, en collaboration avec le consultant principal sur le développement frontend et la correction de bugs.",
+			"keyContributions": {
+				"title": "Contributions clés :",
+				"list": "Résolution de plus de 20 bugs dans la base de code Next.js et React de l'application. \n Implémentation de petites fonctionnalités frontend et d'améliorations sur des composants existants. \n Investigation et résolution d'un problème Python impliquant la bibliothèque Selenium. \n Accompagnement des améliorations continues du code pour renforcer la stabilité et la fiabilité de l'application."
+			}
 		}
 	},
 	"footer": {
