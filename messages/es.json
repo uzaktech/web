@@ -171,6 +171,12 @@
 	},
 	"experienceData": {
 		"present": "actualidad",
+		"duration": {
+			"year": "año",
+			"years": "años",
+			"month": "mes",
+			"months": "meses"
+		},
 		"more": "más",
 		"less": "menos",
 		"youbloom": {

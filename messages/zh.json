@@ -171,6 +171,12 @@
 	},
 	"experienceData": {
 		"present": "至今",
+		"duration": {
+			"year": "年",
+			"years": "年",
+			"month": "个月",
+			"months": "个月"
+		},
 		"more": "展开",
 		"less": "收起",
 		"youbloom": {

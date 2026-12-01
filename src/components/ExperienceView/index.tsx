@@ -47,11 +47,31 @@ const ExperienceBox = ({e}: {e: ExperiencesType}) => {
 	} : null;
 
 	const formatDuration = (totalMonths: number) => {
-		const formatter = new Intl.DurationFormat(dateLocale, { style: "long" });
+		//const formatter = new Intl.DurationFormat(dateLocale, { style: "long" });
 
-		return formatter.format({years: Math.floor(totalMonths / 12), months: totalMonths % 12});
+		//return formatter.format({years: Math.floor(totalMonths / 12), months: totalMonths % 12});
+		//not supported
+
+		const years = Math.floor(totalMonths / 12);
+		const months = totalMonths % 12;
+
+		const translations = {
+			year: [t("duration.year"), t("duration.years")],
+			month: [t("duration.month"), t("duration.months")]
+		};
+
+		const parts = [];
+
+		if (years > 0) {
+			parts.push(`${new Intl.NumberFormat(dateLocale ?? "en-US").format(years)} ${translations.year[years === 1 ? 0 : 1]}`);
+		}
+
+		if (months > 0) {
+			parts.push(`${new Intl.NumberFormat(dateLocale ?? "en-US").format(months)} ${translations.month[months === 1 ? 0 : 1]}`);
+		}
+
+		return parts.join(", ") || `${new Intl.NumberFormat(dateLocale ?? "en-US").format(1)} ${translations.month[0]}`;
 	}
-	
 
 	return (
 		<AnimatedBox 

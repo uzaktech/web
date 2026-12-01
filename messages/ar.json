@@ -171,6 +171,12 @@
 	},
 	"experienceData": {
 		"present": "الحاضر",
+		"duration": {
+			"year": "سنة",
+			"years": "سنوات",
+			"month": "شهر",
+			"months": "أشهر"
+		},
 		"more": "المزيد",
 		"less": "أقل",
 		"youbloom": {

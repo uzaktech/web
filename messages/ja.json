@@ -171,6 +171,12 @@
 	},
 	"experienceData": {
 		"present": "現在",
+		"duration": {
+			"year": "年",
+			"years": "年",
+			"month": "か月",
+			"months": "か月"
+		},
 		"more": "詳細を見る",
 		"less": "閉じる",
 		"youbloom": {
