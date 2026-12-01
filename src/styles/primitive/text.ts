@@ -24,7 +24,8 @@ export type TextProps = {
 	$lSpacing?: string,
 	$align?: string,
 	$tDecoration?: string,
-	$uSelect?: string
+	$uSelect?: string,
+	$titleFont?: boolean
 }
 
 export const defaultText = (props: TextProps & {theme: DefaultTheme}) => css`
@@ -46,7 +47,7 @@ export const defaultText = (props: TextProps & {theme: DefaultTheme}) => css`
 	cursor: ${props.$cursor};
 	text-align: ${props.$align};
 	text-decoration: ${props.$tDecoration};
-	letter-spacing: ${props.$lSpacing};
+	letter-spacing: ${props.$titleFont ? "-.03rem" : props.$lSpacing};
 	user-select: ${props.$uSelect};
 
 	${props.$opcHover != null && css`
@@ -67,10 +68,11 @@ export const H1 = styled.h1<TextProps>`
 	${(p) => cornerBox(p.theme, "2px", undefined, "10px")};
 	
 	position: relative;
+	letter-spacing: -.03rem;
 	font-size: ${({theme, $size}) => $size != null ? theme.fontSize[$size] : theme.fontSize.xxiii};
 	width: fit-content;
 	color: ${({theme, $color, $opc}) => $color || rgba(theme.colors.text, $opc || 1)};
-	font-weight: ${({$weight}) => $weight || 530};
+	font-weight: ${({$weight}) => $weight || 510};
 	margin: ${({$margin}) => $margin ?? "0"};
 	line-height: ${({$lineHeight}) => $lineHeight};
 	letter-spacing: ${({$lSpacing}) => $lSpacing};

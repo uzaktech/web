@@ -41,7 +41,7 @@ export const QuickFacts = () => {
 		>
 			<s.Root>
 				<wp.Row $cursor={!expanded ? "pointer" : undefined} $gap="13px" $jc="space-between" $ai="center" $margin="-3px 0 -3px" onClick={() => !expanded ? setExpanded(true) : {}}>
-					<tx.Span $size="xvii" $weight="450" $opc={1}>{t("title")}</tx.Span>
+					<tx.Span $size="xvii" $weight="430" $opc={1}>{t("title")}</tx.Span>
 
 					<s.ExpandButton onClick={() => setExpanded(!expanded)} $opened={expanded} />
 				</wp.Row>
