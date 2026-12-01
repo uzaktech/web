@@ -40,8 +40,8 @@ export const ExpandButton = styled.div<{$opened?: boolean}>`
 
 	&::before
 	{
-		top: calc(0px + ${(p) => p.$opened ? "-.5px" : "1.5px"});
-		left: calc(0px + ${(p) => p.$opened ? "-.5px" : "1.5px"});
+		top: calc(0px + ${(p) => p.$opened ? "0px" : "1.5px"});
+		left: calc(0px + ${(p) => p.$opened ? "0px" : "1.5px"});
 		box-shadow: 1px 1px 0 0 ${(p) => p.theme.colors.boxShadow};
 	}
 `;
