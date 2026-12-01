@@ -15,7 +15,7 @@ export const Root = styled.div`
 
 export const Section = styled(Wrapper).attrs<{$breakAt?: number, $hero?: boolean}>({as: "section"})`
 	position: relative;
-	display: flex;
+	display: ${(p) => p.$display ?? "flex"};
 	flex-direction: ${({$fDirection}) => $fDirection ?? "column"};
 	gap: ${({$gap}) => $gap ?? "18px"};
 	padding: ${(p) => p.$pad ?? (p.$hero ? "33px 0 13px" : "13px 0")};
@@ -52,7 +52,7 @@ export const Label = styled(Span).attrs({$size: "xvi", $opc: 0.4, $lSpacing: "0.
 	text-transform: uppercase !important;
 `;
 
-export const Title = styled(Span).attrs({as: "h2", $size: "xxii", $weight: "510", $lineHeight: 1.2, $titleFont: true})``;
+export const Title = styled(Span).attrs({as: "h2", $size: "xxii", $weight: "510", $lineHeight: "1.2", $titleFont: true})``;
 
 export const Copy = styled(P).attrs({$opc: 0.79})`
 	max-width: ${(p) => p.$maxWidth ?? "39rem"};
