@@ -6,13 +6,12 @@ import { rgba } from "@/styles";
 export const KzBackground = styled.div`
 	height: 100%;
 	max-height: 370px;
-	z-index: 0;
 	grid-column: 2;
 	grid-row: 1;
-	margin-inline-start: end;
 	width: fit-content;
 	transform: translate(-100%, 0);
 	position: relative;
+	z-index: auto;
 
 	&::after 
 	{
@@ -25,11 +24,11 @@ export const KzBackground = styled.div`
 		border-radius: 50%;
 		box-shadow: 3px 3px 90px 70px  white;
 		opacity: 0.4;
-		z-index: 0;
+		z-index: -1;
 		background-color: white;
 	}
 
-	@media (max-width: 1190px)
+	@media (max-width: 1230px)
 	{
 		&::after 
 		{
@@ -81,6 +80,15 @@ export const KzBackgroundImg = styled.img`
 	-webkit-user-drag: none;
 	opacity: 0.07;
 	//filter: drop-shadow(1px 1px 0 white) drop-shadow(3px 3px 1px ${(p) => rgba(p.theme.colors.boxShadow, 0.4)});
+`;
+
+export const KzBackgroundAbbr = styled.abbr`
+	position: absolute;
+	inset: 0 0;
+	z-index: 2;
+	height: 100%;
+	width: 100%;
+	cursor: help;
 `;
 
 export const HeroImage = styled.img`

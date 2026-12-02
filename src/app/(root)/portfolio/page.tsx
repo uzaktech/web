@@ -82,26 +82,29 @@ export default async function Page() {
 				<sc.Section $hero $display="grid" $gTCol="1fr auto" $gTRow="auto" $fDirection="row" $breakAt={9} $gap="73px 18px" $minSize={[undefined, "fit-content"]} $dSize={[undefined, "calc((100dvh / 3) * 2)"]} $ai="center" 
 					$cssStage={{n: 9, css: {alignItems: "flex-end", gridTemplateRows: "auto auto"}}}
 				>
-					<sc.Content $gCol="1" $gRow="1" $maxSize={["100%", "380px"]} $minSize={["auto", "fit-content"]} $dSize={["100%", "100%"]} $zIndex="3" $cssStage={{n: 9, css: {gridColumnStart: "1", gridColumnEnd: "3", gridRow: 1}}}>
-						<wp.Row $jc="space-between" $zIndex="1">
-							<tx.H1>
-								{t("hero.name")}
-							</tx.H1>
-						</wp.Row>
+					<sc.Content $gCol="1" $gRow="1" $maxSize={["100%", "380px"]} $minSize={["auto", "fit-content"]} $dSize={["100%", "100%"]} $cssStage={{n: 9, css: {gridColumnStart: "1", gridColumnEnd: "3", gridRow: 1}}}>
+						<wp.Col $zIndex="1" $gap="33px" $dSize={[undefined, "fit-content"]}>
+							<wp.Row $jc="space-between" $zIndex="1">
+								<tx.H1>
+									{t("hero.name")}
+								</tx.H1>
+							</wp.Row>
 
-						<sc.Copy $maxWidth="49rem" $zIndex="1">
-							{t("hero.description")}
-						</sc.Copy>
-						
-						<wp.Row $fWrap="wrap" $gap="10px" $zIndex="1">
-							<Cta href="#projects">{t("hero.seeProjects")}</Cta>
-							<Cta clientRender href="/contact" btnProps={{$style: "ghost_link"}}>{t("hero.contactMe")}</Cta>
-							<Cta href="#experience" btnProps={{$style: "ghost_link"}}>{t("hero.seeExperience")}</Cta>
-						</wp.Row>
+							<sc.Copy $maxWidth="49rem" $zIndex="1">
+								{t("hero.description")}
+							</sc.Copy>
+							
+							<wp.Row $fWrap="wrap" $gap="10px" $zIndex="1">
+								<Cta href="#projects">{t("hero.seeProjects")}</Cta>
+								<Cta clientRender href="/contact" btnProps={{$style: "ghost_link"}}>{t("hero.contactMe")}</Cta>
+								<Cta href="#experience" btnProps={{$style: "ghost_link"}}>{t("hero.seeExperience")}</Cta>
+							</wp.Row>
+						</wp.Col>
 					</sc.Content>
 
 					<s.KzBackground>
 						<s.KzBackgroundImg src="/kazuki.png" alt="kazuki background" />
+						<s.KzBackgroundAbbr title="香月 (Kazuki)" />
 					</s.KzBackground>
 
 					<wp.Col $gap="33px" $gCol="2" $gRow="1" $dSize={["fit-content", undefined]} $cssStage={{n: 9, css: {gridRow: "2"}}}>
