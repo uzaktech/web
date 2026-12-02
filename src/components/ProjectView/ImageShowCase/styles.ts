@@ -75,7 +75,6 @@ export const IndexBox = styled.div`
 	height: 1px;
 	cursor: pointer;
 	background-color: ${(p) => rgba(p.theme.colors.boxShadow, 0.3)};
-	transition: all 3s ease;
 
 	&:hover {
 		height: 2px;
@@ -92,9 +91,9 @@ export const IndexBox = styled.div`
 	&::after {
 		content: "";
 		position: absolute;
-		top: -1px;
-		left: -1px;
-		width: calc(100% + 3px);
-		height: calc(100% + 3px);
+		top: -3px;
+		left: -3px;
+		width: calc(100% + 7px);
+		height: calc(100% + 7px);
 	}
 `;
