@@ -1,7 +1,6 @@
 "use client";
 
 import styled from "styled-components";
-import { rgba } from "@/styles";
 
 export const KzBackground = styled.div`
 	height: 100%;
@@ -9,30 +8,37 @@ export const KzBackground = styled.div`
 	grid-column: 2;
 	grid-row: 1;
 	width: fit-content;
-	transform: translate(-100%, 0);
 	position: relative;
 	z-index: auto;
+	transform: translate(-100%, 0);
+
+	[dir="rtl"] &
+	{
+		transform: translate(100%, 0) !important;
+	}
 
 	&::after 
 	{
 		content: '';
-		display: none;
 		position: absolute;
 		height: 50%;
 		aspect-ratio: 1;
 		inset: 0 0;
 		border-radius: 50%;
 		box-shadow: 3px 3px 90px 70px  white;
-		opacity: 0.4;
+		display: flex;
+		opacity: 0;
 		z-index: -1;
 		background-color: white;
+		transition: opacity .13 ease-out;
 	}
+
 
 	@media (max-width: 1230px)
 	{
 		&::after 
 		{
-			display: flex;
+			opacity: 0.4 !important;
 		}	
 	}
 	
@@ -40,13 +46,12 @@ export const KzBackground = styled.div`
 	{
 		grid-row: 2;
 		grid-column: 2;
-		transform: translate(-100%, 0);
 		inset: 0 0;
 		position: absolute;
 		
 		&::after 
 		{
-			display: none;
+			opacity: 0;
 		}	
 	}
 
@@ -54,7 +59,6 @@ export const KzBackground = styled.div`
 	{
 		grid-row: 2;
 		grid-column: 2;
-		transform: translate(-100%, 0);
 		max-height: 330px;
 		position: absolute;
 		inset: 0 0;
@@ -68,7 +72,7 @@ export const KzBackground = styled.div`
 		
 		&::after 
 		{
-			display: flex;
+			opacity: 0.4;
 		}	
 	}
 `;
@@ -79,7 +83,6 @@ export const KzBackgroundImg = styled.img`
 	user-select: none;
 	-webkit-user-drag: none;
 	opacity: 0.07;
-	//filter: drop-shadow(1px 1px 0 white) drop-shadow(3px 3px 1px ${(p) => rgba(p.theme.colors.boxShadow, 0.4)});
 `;
 
 export const KzBackgroundAbbr = styled.abbr`
@@ -88,7 +91,6 @@ export const KzBackgroundAbbr = styled.abbr`
 	z-index: 2;
 	height: 100%;
 	width: 100%;
-	cursor: help;
 `;
 
 export const HeroImage = styled.img`

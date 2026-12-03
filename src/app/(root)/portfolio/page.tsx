@@ -83,8 +83,8 @@ export default async function Page() {
 					$cssStage={{n: 9, css: {alignItems: "flex-end", gridTemplateRows: "auto auto"}}}
 				>
 					<sc.Content $gCol="1" $gRow="1" $maxSize={["100%", "380px"]} $minSize={["auto", "fit-content"]} $dSize={["100%", "100%"]} $cssStage={{n: 9, css: {gridColumnStart: "1", gridColumnEnd: "3", gridRow: 1}}}>
-						<wp.Col $zIndex="1" $gap="33px" $dSize={[undefined, "fit-content"]}>
-							<wp.Row $jc="space-between" $zIndex="1">
+						<wp.Col $zIndex="1" $gap="33px" $dSize={["fit-content", "fit-content"]}>
+							<wp.Row $jc="space-between" $zIndex="1" $dSize={["fit-content", undefined]}>
 								<tx.H1>
 									{t("hero.name")}
 								</tx.H1>
@@ -94,7 +94,7 @@ export default async function Page() {
 								{t("hero.description")}
 							</sc.Copy>
 							
-							<wp.Row $fWrap="wrap" $gap="10px" $zIndex="1">
+							<wp.Row $fWrap="wrap" $gap="10px" $zIndex="1" $dSize={["fit-content", undefined]}>
 								<Cta href="#projects">{t("hero.seeProjects")}</Cta>
 								<Cta clientRender href="/contact" btnProps={{$style: "ghost_link"}}>{t("hero.contactMe")}</Cta>
 								<Cta href="#experience" btnProps={{$style: "ghost_link"}}>{t("hero.seeExperience")}</Cta>
