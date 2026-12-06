@@ -3,7 +3,7 @@ import * as bx from "@/styles/primitive/box";
 import * as tx from "@/styles/primitive/text";
 import * as sc from "@/styles/primitive/section";
 import * as wp from "@/styles/primitive/wrapper";
-import { ContactMessageForm, Link } from "@/components";
+import { AnimatedBox, ContactMessageForm, Link } from "@/components";
 import { Metadata } from "next";
 import { links, linksLabels } from "@/data";
 import { getLocale, getTranslations } from "next-intl/server";
@@ -48,7 +48,11 @@ export default async function Page() {
 						{t("description")}
 					</sc.Copy>
 
-					<bx.Box $padding="9px 13px" $gap="9px" $maxWidth="min(fit-content, 100%)" $width="fit-content">
+					<AnimatedBox 
+						animationView="default" 
+						options={{oneTimeLoad: true}} 
+						boxStyle={{$padding: "9px 13px", $gap: "9px", $maxWidth: "min(fit-content, 100%)", $width: "fit-content"}}
+					>
 						<tx.P $size="xviii" $weight="450">{t("myLinks")}</tx.P>
 
 						<wp.Col $gap="3px">
@@ -84,7 +88,7 @@ export default async function Page() {
 								</wp.Row>
 							</Link>
 						</wp.Col>
-					</bx.Box>
+					</AnimatedBox>
 				</sc.Content>
 
 				<ContactMessageForm />
