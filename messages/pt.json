@@ -7,10 +7,10 @@
 	},
 	"home": {
 		"hero": {
-			"title": "Construindo sonhos incomparáveis com paixão e criatividade",
+			"title": "Dando vida a ideias através da paixão, criatividade e tecnologia.",
 			"description": "Uzak é um estúdio individual onde construo plataformas web, projetos pessoais, ferramentas e mantenho projetos existentes para qualquer pessoa, em qualquer lugar. Cuido de tudo, da primeira ideia ao código e ao produto final.",
 			"selectedWork": "Trabalhos selecionados",
-			"contactMe": "Fale comigo"
+			"contactMe": "Entre em contato"
 		},
 		"about": {
 			"label": "Sobre",
@@ -78,7 +78,7 @@
 	"portfolioPage": {
 		"hero": {
 			"name": "Enzo Kazuki",
-			"description": "Olá! Sou Enzo Kazuki, desenvolvedor full-stack autodidata baseado na Paraíba - Brasil. Estou constantemente expandindo meus conhecimentos, explorando novas tecnologias e transformando ideias em realidade através da paixão por construir coisas, criatividade e curiosidade.",
+			"description": "Oi! Sou Enzo Kazuki, desenvolvedor full-stack da Paraíba, Brasil. Estou constantemente expandindo meus conhecimentos, explorando novas tecnologias e transformando ideias em realidade através da paixão por construir coisas, criatividade e curiosidade.",
 			"seeProjects": "Ver projetos",
 			"contactMe": "Fale comigo",
 			"seeExperience": "Ver experiência",
@@ -87,7 +87,7 @@
 		"about": {
 			"label": "Sobre",
 			"title": "Desenvolvedor full-stack, designer e criador",
-			"p1": "Sou um desenvolvedor independente focado em produtos web que precisam de backend, banco de dados e infraestrutura sólidos, aliados a uma UX cuidadosa e sistemas confiáveis.",
+			"p1": "Sou um desenvolvedor independente focado em construir produtos web com backends sólidos, bancos de dados bem projetados e infraestrutura confiável, complementados por experiências de usuário cuidadosas.",
 			"p2": "Gosto de ter domínio por toda a stack, do design de interface e decisões de produto ao deploy e tudo o que vem depois."
 		},
 		"skills": {

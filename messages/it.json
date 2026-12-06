@@ -7,10 +7,10 @@
 	},
 	"home": {
 		"hero": {
-			"title": "Costruisco sogni incomparabili con passione e creatività",
+			"title": "Dare vita alle idee attraverso passione, creatività e tecnologia.",
 			"description": "Uzak è uno studio individuale in cui realizzo piattaforme web, progetti personali e strumenti, oltre a mantenere progetti esistenti per chiunque, ovunque. Mi occupo di tutto in prima persona, dalla prima idea al codice fino al prodotto finale.",
 			"selectedWork": "Lavori selezionati",
-			"contactMe": "Contattami"
+			"contactMe": "Mettiti in contatto"
 		},
 		"about": {
 			"label": "Chi sono",
@@ -78,7 +78,7 @@
 	"portfolioPage": {
 		"hero": {
 			"name": "Enzo Kazuki",
-			"description": "Ciao! Sono Enzo Kazuki, uno sviluppatore full-stack autodidatta con base a Paraíba - Brasile. Lavoro costantemente per ampliare le mie conoscenze, esplorare nuove tecnologie e trasformare le idee in realtà attraverso la passione per la creazione, la creatività e la curiosità.",
+			"description": "Ciao! Sono Enzo Kazuki, uno sviluppatore full-stack con base a Paraíba - Brasile. Lavoro costantemente per ampliare le mie conoscenze, esplorare nuove tecnologie e trasformare le idee in realtà attraverso la passione per la creazione, la creatività e la curiosità.",
 			"seeProjects": "Vedi progetti",
 			"contactMe": "Contattami",
 			"seeExperience": "Vedi esperienza",
@@ -87,7 +87,7 @@
 		"about": {
 			"label": "Chi sono",
 			"title": "Sviluppatore full-stack, designer e builder",
-			"p1": "Sono uno sviluppatore indipendente focalizzato su prodotti web che richiedono backend, database e infrastruttura solidi, uniti a una UX curata e sistemi affidabili.",
+			"p1": "Sono uno sviluppatore indipendente focalizzato sulla creazione di prodotti web con backend solidi, database ben progettati e un'infrastruttura affidabile, completati da esperienze utente curate.",
 			"p2": "Mi piace avere il pieno controllo dell'intero stack, dal design dell'interfaccia e dalle decisioni di prodotto fino al deploy e a tutto ciò che segue."
 		},
 		"skills": {

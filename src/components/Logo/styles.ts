@@ -11,7 +11,7 @@ export const Root = styled.a`
 	width: fit-content;
 	min-width: fit-content;
 	overflow: hidden;
-	margin: 0 0 0 3px;
+	margin-inline-start: 3px;
 	max-width: 100%;
 	cursor: pointer;
 `;

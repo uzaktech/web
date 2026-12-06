@@ -7,10 +7,10 @@
 	},
 	"home": {
 		"hero": {
-			"title": "Construyendo sueños incomparables con pasión y creatividad",
+			"title": "Dando vida a las ideas a través de la pasión, la creatividad y la tecnología.",
 			"description": "Uzak es un estudio unipersonal donde desarrollo plataformas web, proyectos personales y herramientas, además de mantener proyectos existentes para cualquier persona, en cualquier lugar. Me encargo de todo personalmente, desde la primera idea hasta el código y el producto final.",
 			"selectedWork": "Trabajos seleccionados",
-			"contactMe": "Contáctame"
+			"contactMe": "Ponte en contacto"
 		},
 		"about": {
 			"label": "Sobre mí",
@@ -78,7 +78,7 @@
 	"portfolioPage": {
 		"hero": {
 			"name": "Enzo Kazuki",
-			"description": "¡Hola! Soy Enzo Kazuki, un desarrollador full-stack autodidacta radicado en Paraíba - Brasil. Trabajo constantemente para ampliar mis conocimientos, explorar nuevas tecnologías y convertir ideas en algo real a través de mi pasión por crear, mi creatividad y mi curiosidad.",
+			"description": "¡Hola! Soy Enzo Kazuki, un desarrollador full-stack radicado en Paraíba - Brasil. Trabajo constantemente para ampliar mis conocimientos, explorar nuevas tecnologías y convertir ideas en algo real a través de mi pasión por crear, mi creatividad y mi curiosidad.",
 			"seeProjects": "Ver proyectos",
 			"contactMe": "Contáctame",
 			"seeExperience": "Ver experiencia",
@@ -87,13 +87,13 @@
 		"about": {
 			"label": "Sobre mí",
 			"title": "Desarrollador full-stack, diseñador y creador",
-			"p1": "Soy un desarrollador independiente enfocado en productos web que necesitan un backend, una base de datos y una infraestructura sólidos, junto con una UX cuidada y sistemas confiables.",
+			"p1": "Soy un desarrollador independiente enfocado en construir productos web con backends sólidos, bases de datos bien diseñadas e infraestructura confiable, complementados con experiencias de usuario cuidadas.",
 			"p2": "Me gusta tener control sobre todo el stack, desde el diseño de interfaces y las decisiones de producto hasta el despliegue y todo lo que viene después."
 		},
 		"skills": {
 			"label": "Habilidades",
 			"title": "Con qué trabajo",
-			"description": "Soy desarrollador full-stack. Trabajo en todo el stack, aunque suelo disfrutar más del back-end."
+			"description": "Trabajo en todo el full stack, aunque disfruto especialmente del desarrollo backend."
 		},
 		"projects": {
 			"label": "Proyectos",

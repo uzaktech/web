@@ -7,10 +7,10 @@
 	},
 	"home": {
 		"hero": {
-			"title": "Building incomparable dreams with passion and creativity",
+			"title": "Bringing ideas to life through passion, creativity, and technology.",
 			"description": "Uzak is a one-person studio where I build web platforms, personal projects, tools, and maintain existing projects for anyone, anywhere. I handle everything myself, from the first idea to the code and the final product.",
 			"selectedWork": "Selected work",
-			"contactMe": "Contact me"
+			"contactMe": "Get in touch"
 		},
 		"about": {
 			"label": "About",
@@ -78,7 +78,7 @@
 	"portfolioPage": {
 		"hero": {
 			"name": "Enzo Kazuki",
-			"description": "Hello! I'm Enzo Kazuki a self-taught full-stack developer based in Paraíba - Brazil. I'm constantly working towards expanding my knowledge, exploring new technologies, and turning ideas into something real through my passion for building things, creativity, and curiosity.",
+			"description": "Hi! I'm Enzo Kazuki, a full-stack developer based in Paraíba - Brazil. I'm constantly working towards expanding my knowledge, exploring new technologies, and turning ideas into something real through my passion for building things, creativity, and curiosity.",
 			"seeProjects": "See projects",
 			"contactMe": "Contact me",
 			"seeExperience": "See experience",
@@ -87,13 +87,13 @@
 		"about": {
 			"label": "About",
 			"title": "Full-stack developer, designer, and builder",
-			"p1": "I'm an independent developer focused on web products that need a solid backend, database, and infrastructure, along with thoughtful UX and reliable systems.",
+			"p1": "I'm an independent developer focused on building web products with solid backends, well-designed databases, and reliable infrastructure, complemented by thoughtful user experiences.",
 			"p2": "I like having ownership across the stack, from interface design and product decisions to deployment and everything that comes after."
 		},
 		"skills": {
 			"label": "Skills",
 			"title": "What I work with",
-			"description": "I'm a full-stack developer. I work across the stack, but I tend to enjoy the back-end more."
+			"description": "I work across the full stack, although I particularly enjoy backend development."
 		},
 		"projects": {
 			"label": "Projects",
